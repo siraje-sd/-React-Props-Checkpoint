@@ -1,0 +1,23 @@
+body, html, #root {
+  height: 100%;
+  margin: 0;      
+  padding: 0;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.custom-title {
+  font-family: 'Arial Black', sans-serif; 
+  font-size: 3rem;                     
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7); 
+  letter-spacing: 2px;                   
+  font-weight: bold;                      
+  transition: all 0.3s ease;              
+}
+
+.custom-title:hover {
+  color: #ffcc00;                        
+  text-shadow: 3px 3px 8px rgba(0,0,0,0.9);
+}
+
+
